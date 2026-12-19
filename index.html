@@ -98,6 +98,7 @@ a.send{display:block;text-align:center;text-decoration:none;background:linear-gr
     <button class="back" id="closeBtn" type="button">← Back to menu</button>
     <h3>Your order</h3>
     <div id="lines"></div>
+    <p class="hint" id="chargeNote" role="note"></p>
     <label for="name">Your name</label>
     <input id="name" autocomplete="name" placeholder="Rahul Sharma">
     <label for="phone">Your phone number</label>
@@ -165,6 +166,11 @@ function drawSheet(){
     '<div class="qty"><button data-k="'+x.k+'" data-d="-1" aria-label="Decrease quantity">−</button><span>'+x.q+'</span><button data-k="'+x.k+'" data-d="1" aria-label="Increase quantity">+</button></div>'+
     '<div class="cs">'+money(x.s)+'</div><button class="rm" data-k="'+x.k+'" data-d="-'+x.q+'" aria-label="Remove '+x.n+'">✕</button></div>'}).join("")+
     '<div class="line tot"><span>Total</span><span>'+money(L.tot)+'</span></div>';
+  drawChargeNote();
+}
+function drawChargeNote(){
+  var ot=document.querySelector('input[name="ot"]:checked').value;
+  $("chargeNote").textContent="Packing charges are extra"+(ot==="Delivery"?" and delivery charges are extra too":"")+" — the final bill will be informed by the restaurant.";
 }
 document.addEventListener("click", function(e){
   var b = e.target.closest("[data-k]");
@@ -175,7 +181,7 @@ document.addEventListener("click", function(e){
 });
 $("cartBtn").onclick = function(){$("hint").textContent="";$("err").textContent="";drawSheet();$("sheet").classList.add("open")};
 $("closeBtn").onclick = function(){$("sheet").classList.remove("open")};
-document.querySelectorAll('input[name="ot"]').forEach(function(r){r.onchange=function(){$("addrWrap").style.display=r.value==="Delivery"&&r.checked?"block":"none"}});
+document.querySelectorAll('input[name="ot"]').forEach(function(r){r.onchange=function(){$("addrWrap").style.display=r.value==="Delivery"&&r.checked?"block":"none";drawChargeNote()}});
 function build(){
   var name=$("name").value.trim(),phone=$("phone").value.trim(),ot=document.querySelector('input[name="ot"]:checked').value,addr=$("addr").value.trim(),note=$("note").value.trim();
   var digits=phone.replace(/\D/g,""),L=lines();
@@ -185,7 +191,8 @@ function build(){
   if(ot==="Delivery"&&!addr)return {err:"Please enter a delivery address."};
   var msg="*New Order – "+RESTAURANT_NAME+"*\n\n";
   L.o.forEach(function(x){msg+=x.q+" x "+x.n+" = "+CURRENCY+x.s+"\n"});
-  msg+="\n*Total: "+CURRENCY+L.tot+"*\n\nName: "+name+"\nPhone: "+phone+"\nType: "+ot+"\n";
+  msg+="\n*Total: "+CURRENCY+L.tot+"*\n";
+  msg+="(Packing charges are extra"+(ot==="Delivery"?" and delivery charges are extra too":"")+" — restaurant will inform the final bill.)\n\nName: "+name+"\nPhone: "+phone+"\nType: "+ot+"\n";
   if(ot==="Delivery")msg+="Address: "+addr+"\n";
   if(note)msg+="Note: "+note+"\n";
   return {msg:msg};
