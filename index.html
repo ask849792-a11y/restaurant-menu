@@ -264,7 +264,7 @@ $("vegBtn").onclick=function(){VEG=!VEG;this.setAttribute("aria-pressed",VEG);re
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("sheet").classList.remove("open");$("offers").classList.remove("open")}});
 $("offers").addEventListener("click",function(e){if(e.target===this)this.classList.remove("open")});
 render();
-var DATA_URLS=["https://cdn.jsdelivr.net/gh/ask849792-a11y/restaurant-menu@main/data.json","/data.json"];
+var DATA_URLS=["https://raw.githubusercontent.com/ask849792-a11y/restaurant-menu/main/data.json?t="+Date.now(),"https://cdn.jsdelivr.net/gh/ask849792-a11y/restaurant-menu@main/data.json?t="+Date.now(),"/data.json"];
 function loadData(i){
   return fetch(DATA_URLS[i],{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){
     if(i+1<DATA_URLS.length)return loadData(i+1);
