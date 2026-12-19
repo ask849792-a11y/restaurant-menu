@@ -49,8 +49,12 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px soli
 #bar{position:fixed;left:0;right:0;bottom:0;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line);z-index:6}
 #bar button{display:flex;width:100%;max-width:720px;margin:0 auto;justify-content:space-between;border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:600;padding:14px 18px;cursor:pointer}
 #bar button:disabled{opacity:.45;cursor:default}
-#sheet{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10;display:none;align-items:flex-end;justify-content:center}
-#sheet.open{display:flex}
+#sheet,#offers{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:10;display:none;align-items:flex-end;justify-content:center}
+#sheet.open,#offers.open{display:flex}
+.offercard{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:16px;margin:14px 0}
+.offercard h4{font-family:var(--serif);font-size:1.3rem;margin:0 0 4px;color:var(--accent)}
+.offercard p{margin:4px 0}
+.offercard .code{display:inline-block;margin-top:8px;padding:4px 10px;border:1px dashed var(--gold);border-radius:8px;font-weight:600;letter-spacing:.5px}
 .panel{background:var(--bg);width:100%;max-width:720px;max-height:92%;overflow:auto;border-radius:18px 18px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px))}
 .panel h3{font-family:var(--serif);margin:0 0 10px;font-size:1.6rem}
 .line{display:flex;justify-content:space-between;gap:10px;padding:6px 0}
@@ -108,6 +112,14 @@ document.getElementById("installBtn").addEventListener("click",function(){if(_ip
 <main id="menu"></main>
 <div id="bar"><button id="cartBtn" disabled><span id="cCount">Cart is empty</span><span id="cTotal"></span></button></div>
 
+<div id="offers" role="dialog" aria-modal="true" aria-label="Offers">
+  <div class="panel">
+    <button class="back" id="offersBack" type="button">← Back to menu</button>
+    <h3>Offers</h3>
+    <div id="offerList"></div>
+  </div>
+</div>
+
 <div id="sheet" role="dialog" aria-modal="true" aria-label="Your order">
   <div class="panel">
     <button class="back" id="closeBtn" type="button">← Back to menu</button>
@@ -161,6 +173,7 @@ function render(){
         :'<button class="add" data-k="'+k+'" data-d="1">Add</button>')+'</div>';
     });
     th+='<button data-c="sec'+ci+'">'+c.cat+'</button>';
+    if(ci===MENU.length-1)th='<button data-offers="1">Offers</button>'+th;
     if(ih)h+='<section id="sec'+ci+'"><h2>'+c.cat+'</h2>'+ih+'</section>';
   });
   if(!h)h='<p class="empty">No dishes found. Try another name.</p>';
@@ -183,6 +196,16 @@ function drawSheet(){
     '<div class="line tot"><span>Total</span><span>'+money(L.tot)+'</span></div>';
   drawChargeNote();
 }
+var OFFERS = [
+  // Send your offers to add them here, one per line:
+  // {title:"Offer title", desc:"Offer details", code:"CODE"}
+];
+function drawOffers(){
+  $("offerList").innerHTML=OFFERS.length?OFFERS.map(function(o){
+    return '<div class="offercard"><h4>'+o.title+'</h4>'+(o.desc?'<p>'+o.desc+'</p>':'')+(o.code?'<span class="code">Code: '+o.code+'</span>':'')+'</div>';
+  }).join(""):'<p class="empty">No offers right now. Check back soon!</p>';
+}
+$("offersBack").onclick=function(){$("offers").classList.remove("open")};
 function drawChargeNote(){
   var ot=document.querySelector('input[name="ot"]:checked').value;
   $("chargeNote").textContent="Packing charges are extra"+(ot==="Delivery"?" and delivery charges are extra too":"")+" — the final bill will be informed by the restaurant.";
@@ -191,6 +214,7 @@ document.addEventListener("click", function(e){
   var b = e.target.closest("[data-k]");
   if(b){var k=b.dataset.k;cart[k]=Math.max(0,(cart[k]||0)+Number(b.dataset.d));if(!cart[k])delete cart[k];
     var y=window.scrollY;render();window.scrollTo(0,y);if($("sheet").classList.contains("open")){drawSheet();if(!Object.keys(cart).length)$("sheet").classList.remove("open")}return}
+  if(e.target.closest("[data-offers]")){drawOffers();$("offers").classList.add("open");return}
   var t = e.target.closest("[data-c]");
   if(t){var el=$(t.dataset.c);if(el){el.scrollIntoView({behavior:"smooth",block:"start"})}}
 });
@@ -240,7 +264,8 @@ $("copyBtn").onclick=function(){
 };
 $("q").oninput=function(){Q=this.value.trim().toLowerCase();render()};
 $("vegBtn").onclick=function(){VEG=!VEG;this.setAttribute("aria-pressed",VEG);render()};
-document.addEventListener("keydown",function(e){if(e.key==="Escape")$("sheet").classList.remove("open")});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("sheet").classList.remove("open");$("offers").classList.remove("open")}});
+$("offers").addEventListener("click",function(e){if(e.target===this)this.classList.remove("open")});
 render();
 </script>
 </body>
