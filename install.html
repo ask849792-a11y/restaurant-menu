@@ -3,6 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8f6510">
+<link rel="manifest" href="/manifest.webmanifest">
 <title>Install SWADISHTA App</title>
 <style>
 body{margin:0;font-family:system-ui,sans-serif;background:#faf6ec;color:#3d2c0a;display:flex;min-height:100vh;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
@@ -10,7 +12,8 @@ body{margin:0;font-family:system-ui,sans-serif;background:#faf6ec;color:#3d2c0a;
 h1{font-size:28px;margin:0 0 8px}
 p{line-height:1.5;margin:8px 0}
 ol{text-align:left;display:inline-block;line-height:1.9;padding-left:20px;margin:16px 0}
-a.btn{display:block;background:#8f6510;color:#fff;text-decoration:none;padding:16px;border-radius:12px;font-size:18px;font-weight:600;margin:20px 0}
+a.btn,button.btn{display:block;width:100%;box-sizing:border-box;background:#8f6510;color:#fff;text-decoration:none;border:0;padding:16px;border-radius:12px;font:inherit;font-size:18px;font-weight:600;margin:16px 0;cursor:pointer}
+.note{background:#fff3d6;border:1px solid #e3c98a;border-radius:10px;padding:12px;font-size:15px}
 </style>
 </head>
 <body>
@@ -18,14 +21,33 @@ a.btn{display:block;background:#8f6510;color:#fff;text-decoration:none;padding:1
   <img src="/icons/icon-512.png" alt="SWADISHTA app icon" width="96" height="96" style="border-radius:20px">
   <h1>SWADISHTA</h1>
   <p>Install the app on your phone — it's free.</p>
-  <a class="btn" href="/">Open &amp; Install the App</a>
+  <div id="inapp" class="note" style="display:none">You are viewing this inside an app (WhatsApp/Instagram). Installation only works in <b>Chrome</b> — tap below to open in Chrome.</div>
+  <a id="chromeBtn" class="btn" style="display:none" href="#">Open in Chrome</a>
+  <button id="installBtn" class="btn" type="button" style="display:none">Install app</button>
+  <a id="openBtn" class="btn" href="/">Open the Menu</a>
   <ol>
-    <li>Tap the button above to open the menu.</li>
+    <li>Tap <b>Install app</b> when it appears (or open <b>https://repo-rho-sepia.vercel.app</b> in Chrome).</li>
     <li>In Chrome, tap the <b>⋮</b> menu (three dots, top right).</li>
     <li>Tap <b>Add to Home screen</b> / <b>Install app</b>.</li>
     <li>The SWADISHTA app icon appears on your home screen.</li>
   </ol>
   <p style="font-size:13px;opacity:.7">iPhone (Safari): Share button → Add to Home Screen.</p>
 </div>
+<script>
+if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js");
+var ua=navigator.userAgent||"";
+var isAndroid=/Android/i.test(ua);
+var isInApp=/; wv\)/i.test(ua)||/FBAN|FBAV|Instagram|Line\//i.test(ua);
+if(isAndroid&&isInApp){
+  document.getElementById("inapp").style.display="block";
+  var cb=document.getElementById("chromeBtn");
+  cb.href="intent://repo-rho-sepia.vercel.app/#Intent;scheme=https;package=com.android.chrome;end";
+  cb.style.display="block";
+  document.getElementById("openBtn").style.display="none";
+}
+var _ip=null;
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();_ip=e;document.getElementById("installBtn").style.display="block";});
+document.getElementById("installBtn").addEventListener("click",function(){if(_ip){_ip.prompt();_ip.userChoice.then(function(){_ip=null;document.getElementById("installBtn").style.display="none";});}});
+</script>
 </body>
 </html>
