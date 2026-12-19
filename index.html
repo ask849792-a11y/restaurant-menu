@@ -196,10 +196,7 @@ function drawSheet(){
     '<div class="line tot"><span>Total</span><span>'+money(L.tot)+'</span></div>';
   drawChargeNote();
 }
-var OFFERS = [
-  // Send your offers to add them here, one per line:
-  // {title:"Offer title", desc:"Offer details", code:"CODE"}
-];
+var OFFERS = [];
 function drawOffers(){
   $("offerList").innerHTML=OFFERS.length?OFFERS.map(function(o){
     return '<div class="offercard"><h4>'+o.title+'</h4>'+(o.desc?'<p>'+o.desc+'</p>':'')+(o.code?'<span class="code">Code: '+o.code+'</span>':'')+'</div>';
@@ -267,6 +264,21 @@ $("vegBtn").onclick=function(){VEG=!VEG;this.setAttribute("aria-pressed",VEG);re
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){$("sheet").classList.remove("open");$("offers").classList.remove("open")}});
 $("offers").addEventListener("click",function(e){if(e.target===this)this.classList.remove("open")});
 render();
+var DATA_URLS=["https://cdn.jsdelivr.net/gh/ask849792-a11y/restaurant-menu@main/data.json","/data.json"];
+function loadData(i){
+  return fetch(DATA_URLS[i],{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){
+    if(i+1<DATA_URLS.length)return loadData(i+1);
+    throw 0;
+  });
+}
+loadData(0).then(function(d){
+  if(!d)return;
+  if(d.whatsapp)WHATSAPP_NUMBER=String(d.whatsapp);
+  if(d.currency)CURRENCY=d.currency;
+  if(Array.isArray(d.menu))MENU=d.menu;
+  if(Array.isArray(d.offers))OFFERS=d.offers;
+  render();
+}).catch(function(){});
 </script>
 </body>
 </html>

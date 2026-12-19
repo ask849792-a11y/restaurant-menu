@@ -1,0 +1,2343 @@
+{
+ "whatsapp": "916363287266",
+ "currency": "₹",
+ "menu": [
+  {
+   "cat": "Veg Soups",
+   "items": [
+    {
+     "n": "Veg Clear Soup",
+     "d": "",
+     "p": 100,
+     "v": 1,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Veg Hot & Sour Soup",
+     "d": "",
+     "p": 130,
+     "v": 1,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Veg Manchow Soup",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Sweet Corn Veg Soup",
+     "d": "",
+     "p": 130,
+     "v": 1,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Lemon Coriander Veg Soup",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Cream Of Mushroom Soup",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "soup-veg"
+    }
+   ]
+  },
+  {
+   "cat": "Non-Veg Soups",
+   "items": [
+    {
+     "n": "Plain Soup",
+     "d": "Sundays only",
+     "p": 40,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Chicken Clear Soup",
+     "d": "",
+     "p": 120,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Sweet Corn Chicken Soup",
+     "d": "",
+     "p": 140,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Mutton Leg Soup",
+     "d": "Sundays only",
+     "p": 140,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Lemon Coriander Chicken Soup",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Chicken Manchow Soup",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Chicken Hot & Sour Soup",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Lemon Coriander Prawns Soup",
+     "d": "",
+     "p": 190,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Prawns Manchow Soup",
+     "d": "",
+     "p": 190,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Prawns Hot & Sour Soup",
+     "d": "",
+     "p": 190,
+     "v": 0,
+     "i": "soup-veg"
+    },
+    {
+     "n": "Sweet Corn Prawns Soup",
+     "d": "",
+     "p": 190,
+     "v": 0,
+     "i": "soup-veg"
+    }
+   ]
+  },
+  {
+   "cat": "Veg Starters",
+   "items": [
+    {
+     "n": "Masala Papad",
+     "d": "",
+     "p": 60,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Aloo Jeera",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Aloo Gobi Dry",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Crispy Honey Chilli Potato",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Bhindi Fry",
+     "d": "",
+     "p": 110,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "French Fries",
+     "d": "",
+     "p": 120,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Gobi Munchuri",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Gobi Chilli",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Gobi Lemon",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Veg Ball Manchurian",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Baby Corn Chilli",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Baby Corn Lemon",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Baby Corn Pepper",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Crispy Pepper Baby Corn",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Baby Corn 65",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Baby Corn Manchurian",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "American Crispy Corn",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom 65",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Chilli",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Lemon",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Pepper",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Kabab",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Manchurian",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Paneer Chilli",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Pepper Crispy",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Shimla Bhurji Dry",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Pepper Dry",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Pakoda",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Kabab",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Popcorn",
+     "d": "",
+     "p": 230,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Finger",
+     "d": "",
+     "p": 230,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Manchurian",
+     "d": "",
+     "p": 230,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer 65",
+     "d": "",
+     "p": 230,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Butter Garlic Paneer",
+     "d": "",
+     "p": 260,
+     "v": 1,
+     "i": "paneer"
+    }
+   ]
+  },
+  {
+   "cat": "Veg Tandoori Starters",
+   "items": [
+    {
+     "n": "Mushroom Tikka",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Gobi Tikka",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Stuffed Mushroom Tikka",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Paneer Tikka",
+     "d": "",
+     "p": 220,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Ajwaini Paneer Tikka",
+     "d": "",
+     "p": 230,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Afghani Paneer Tikka",
+     "d": "",
+     "p": 240,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Banjara Paneer Tikka",
+     "d": "",
+     "p": 240,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Hariyali Paneer Tikka",
+     "d": "",
+     "p": 240,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Malai Paneer Tikka",
+     "d": "",
+     "p": 240,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Stuffed Paneer Tikka",
+     "d": "",
+     "p": 250,
+     "v": 1,
+     "i": "paneer"
+    }
+   ]
+  },
+  {
+   "cat": "Chicken Starters",
+   "items": [
+    {
+     "n": "Chicken 65",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chicken65"
+    },
+    {
+     "n": "Lemon Chicken",
+     "d": "",
+     "p": 190,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Manchurian",
+     "d": "",
+     "p": 190,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Lovely Chicken Wings",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Lollipop",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken65"
+    },
+    {
+     "n": "Chicken Pakoda",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Chicken Popcorn",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chilli Chicken",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chilli-chicken"
+    },
+    {
+     "n": "Crispy Pepper Chicken",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Finger",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Hong Kong Chicken",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Papdi Basket Chicken",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Spicy Pepper Wings",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken65"
+    },
+    {
+     "n": "Chicken Schezwan",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Pepper Chicken B.l.",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "French Chicken",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Kur_kure",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Lollipop Manchurian",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken65"
+    },
+    {
+     "n": "Chicken Nuggets",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Keema Voda",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    }
+   ]
+  },
+  {
+   "cat": "Tandoori Non-Veg Starters",
+   "items": [
+    {
+     "n": "Kalmi Kabab (Single)",
+     "d": "",
+     "p": 100,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Kalmi Kabab",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Tandoori Kabab",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Lehsuni Kabab",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Chicken Tikka B.l.",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Tandoori Papper Kabab",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Curry Leaf Kabab",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Chicken Pista Kabab",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Tandoori Chicken Half",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Tandoori Chicken Full",
+     "d": "",
+     "p": 450,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Murgh Banjara Tikka Bone",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Murgh Banjara Tikka B.l.",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Murgh Reshmi Kabab Bone",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Murgh Reshmi Kabab B.l.",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Murgh Hariyali Tikka Bone",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Murgh Hariyali Tikka B.l.",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Murgh Afghani Tikka Bone",
+     "d": "",
+     "p": 230,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Murgh Afghani Tikka B.l.",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Malai Tikka Bone",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Malai Tikka B.l.",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Chicken Seek Kabab",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Pahadi Kabab",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Tandoori Lolipop",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Mutton Seek Kabab",
+     "d": "",
+     "p": 360,
+     "v": 0,
+     "i": "kabab"
+    }
+   ]
+  },
+  {
+   "cat": "Nati Style Chicken",
+   "items": [
+    {
+     "n": "Kabab Full",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Kabab Half",
+     "d": "",
+     "p": 100,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Nati Style Chilli Chicken",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chilli-chicken"
+    },
+    {
+     "n": "Andhara Style Chilli Chicken",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chilli-chicken"
+    },
+    {
+     "n": "Guntur Chilli Chicken",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chilli-chicken"
+    },
+    {
+     "n": "Guntur Chicken",
+     "d": "",
+     "p": 210,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Sukka",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Pepper Dry",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Fry",
+     "d": "",
+     "p": 220,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Ghee Roast",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    }
+   ]
+  },
+  {
+   "cat": "Mutton Starters",
+   "items": [
+    {
+     "n": "Mutton Pepper Dry",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Fry",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Ghee Roast",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Dry",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Sukka",
+     "d": "",
+     "p": 320,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Keema Fry / Dry (Full)",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Keema Fry / Dry (Half)",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Head Meat Pepper Dry",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Head Meat Fry",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Boti Fry",
+     "d": "",
+     "p": 270,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Boti Pepper Dry",
+     "d": "",
+     "p": 270,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Egg Boti Fry",
+     "d": "",
+     "p": 290,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Mutton Botti Gojj",
+     "d": "",
+     "p": 270,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Chilli",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    }
+   ]
+  },
+  {
+   "cat": "Sea Food",
+   "items": [
+    {
+     "n": "Fish Kabab",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Fish 65",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "chicken65"
+    },
+    {
+     "n": "Fish Chilli",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "fish-curry"
+    },
+    {
+     "n": "Fish Finger",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "fish-curry"
+    },
+    {
+     "n": "Fish Lemon",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "fish-curry"
+    },
+    {
+     "n": "Fish Manchurian",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "fish-curry"
+    },
+    {
+     "n": "Fish Tikka",
+     "d": "",
+     "p": 280,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Fish Butter Garlic",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "fish-curry"
+    },
+    {
+     "n": "Crispy Fried Fish",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "fish-curry"
+    },
+    {
+     "n": "Prawns 65",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "chicken65"
+    },
+    {
+     "n": "Prawns Chilli",
+     "d": "",
+     "p": 290,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Prawns Fry",
+     "d": "",
+     "p": 290,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Prawns Kabab",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "kabab"
+    },
+    {
+     "n": "Prawns Koli Vada",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Prawns Lemon",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Prawns Manchurian",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Prawns Pepper Dry",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Prawns Tandoor Tikka",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Prawns Ajwaini Tikka",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "tandoori"
+    },
+    {
+     "n": "Prawns Ghee Roast",
+     "d": "",
+     "p": 320,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Prawns Butter Garlic",
+     "d": "",
+     "p": 320,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Crispy Fried Prawns",
+     "d": "",
+     "p": 360,
+     "v": 0,
+     "i": "prawns"
+    }
+   ]
+  },
+  {
+   "cat": "Egg Items",
+   "items": [
+    {
+     "n": "Boiled Egg (Single)",
+     "d": "",
+     "p": 20,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Boiled Egg (2 pcs)",
+     "d": "",
+     "p": 30,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Half Boiled",
+     "d": "",
+     "p": 40,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Bhurji",
+     "d": "",
+     "p": 80,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Omelet",
+     "d": "",
+     "p": 80,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Pakoda",
+     "d": "",
+     "p": 100,
+     "v": 0,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Egg Pepper",
+     "d": "",
+     "p": 100,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Chilli",
+     "d": "",
+     "p": 120,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Lemon",
+     "d": "",
+     "p": 120,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Manchurian",
+     "d": "",
+     "p": 120,
+     "v": 0,
+     "i": "egg-curry"
+    }
+   ]
+  },
+  {
+   "cat": "Dal",
+   "items": [
+    {
+     "n": "Dal Fry",
+     "d": "",
+     "p": 100,
+     "v": 1,
+     "i": "dal"
+    },
+    {
+     "n": "Dal Palak",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "dal"
+    },
+    {
+     "n": "Dal Tadka",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "dal"
+    }
+   ]
+  },
+  {
+   "cat": "Veg Main Course",
+   "items": [
+    {
+     "n": "Veg Chettinad",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Veg Hyderabadi",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Veg Kali Mirchi",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Veg Kolhapuri",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Veg Kadai",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Aloo Gobi Matar Masala",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Bhindi Masala",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Capsicum Masala",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Gobi Matar Masala",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Kadai",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mushroom Matar Masala",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Methi Matar Malai",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "kabab"
+    },
+    {
+     "n": "Paneer Matar Masala",
+     "d": "",
+     "p": 200,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Kadai",
+     "d": "",
+     "p": 200,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Palak Paneer",
+     "d": "",
+     "p": 200,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Hyderabadi",
+     "d": "",
+     "p": 200,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Butter Masala",
+     "d": "",
+     "p": 250,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Kolhapuri",
+     "d": "",
+     "p": 230,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Tikka Masala",
+     "d": "",
+     "p": 250,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Kaju Masala",
+     "d": "",
+     "p": 250,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Lasooni Palak",
+     "d": "",
+     "p": 210,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Corn Palak",
+     "d": "",
+     "p": 200,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Veg Diwani Handi",
+     "d": "",
+     "p": 220,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Paneer Patiyala",
+     "d": "",
+     "p": 260,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Rajwadi",
+     "d": "",
+     "p": 290,
+     "v": 1,
+     "i": "paneer"
+    }
+   ]
+  },
+  {
+   "cat": "Chicken Main Course",
+   "items": [
+    {
+     "n": "Chicken Kadai",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Butter Chicken Masala",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Chettinad",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Do Pyaza",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Hyderabad",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Kali Mirch",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Tikka Masala",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Rara",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Kohlapuri",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Masala",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Butter Garlic Chicken",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Diwani Handi",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Patiyala",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Lababdar",
+     "d": "",
+     "p": 240,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Italo Chicken",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Amritsari",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Bharta",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "chicken-curry"
+    }
+   ]
+  },
+  {
+   "cat": "Mutton Main Course",
+   "items": [
+    {
+     "n": "Head Meat",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Bhuna Mutton Masala",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Curry",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Masala",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Kadai",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Do Pyaza",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Hyderabadi",
+     "d": "",
+     "p": 310,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Kholapuri",
+     "d": "",
+     "p": 330,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Chops",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Rara",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Rogan Josh",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Keema Masala",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    }
+   ]
+  },
+  {
+   "cat": "Egg Curry",
+   "items": [
+    {
+     "n": "Egg Masala",
+     "d": "",
+     "p": 150,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Mughlai",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "egg-curry"
+    }
+   ]
+  },
+  {
+   "cat": "Roti & Breads",
+   "items": [
+    {
+     "n": "Roti",
+     "d": "",
+     "p": 40,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Kulcha",
+     "d": "",
+     "p": 50,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Naan",
+     "d": "",
+     "p": 50,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Butter Roti",
+     "d": "",
+     "p": 50,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Butter Kulcha",
+     "d": "",
+     "p": 60,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Butter Naan",
+     "d": "",
+     "p": 60,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Methi Roti",
+     "d": "",
+     "p": 60,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Garlic Naan",
+     "d": "",
+     "p": 70,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Butter Garlic Naan",
+     "d": "",
+     "p": 80,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Stuffed Kulcha",
+     "d": "",
+     "p": 120,
+     "v": 1,
+     "i": "naan"
+    },
+    {
+     "n": "Lachha Paratha",
+     "d": "",
+     "p": 60,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Tandoori Paratha",
+     "d": "",
+     "p": 70,
+     "v": 1,
+     "i": "tandoori"
+    },
+    {
+     "n": "Methi Paratha",
+     "d": "",
+     "p": 70,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Aloo Paratha",
+     "d": "",
+     "p": 100,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Stuffed Paratha",
+     "d": "",
+     "p": 120,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Paneer Paratha",
+     "d": "",
+     "p": 130,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Roti Curry",
+     "d": "",
+     "p": 100,
+     "v": 1,
+     "i": "paratha"
+    },
+    {
+     "n": "Butter Roti Curry",
+     "d": "",
+     "p": 120,
+     "v": 1,
+     "i": "paratha"
+    }
+   ]
+  },
+  {
+   "cat": "Biryani",
+   "items": [
+    {
+     "n": "Kushka",
+     "d": "",
+     "p": 110,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mutton Kushka",
+     "d": "Sundays only",
+     "p": 140,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Veg Biryani",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Mushroom Biryani",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Paneer Biryani",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Egg Biryani",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Nati Chicken Biryani",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Andhra Biryani",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "biryani"
+    },
+    {
+     "n": "Hyderabadi Chicken Biryani",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Mutton White Pulao",
+     "d": "Sundays only",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Mutton Biryani",
+     "d": "Sundays only",
+     "p": 300,
+     "v": 0,
+     "i": "mutton"
+    },
+    {
+     "n": "Hyderabadi / Andhra Biryani Kushka",
+     "d": "",
+     "p": 120,
+     "v": 1,
+     "i": "biryani"
+    }
+   ]
+  },
+  {
+   "cat": "Veg Rice",
+   "items": [
+    {
+     "n": "Ragi Mudde",
+     "d": "",
+     "p": 30,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "White Rice Half",
+     "d": "",
+     "p": 40,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Ragi Mudde With Sambar/Curry",
+     "d": "",
+     "p": 50,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "White Rice Full",
+     "d": "",
+     "p": 50,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Anna Sambar",
+     "d": "",
+     "p": 60,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Veg Fried Rice",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Gobi Fried Rice",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Green Peas Fried Rice",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Pulao",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Peas Pulao",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Schezwan Fried Rice",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Singapore Fried Rice",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Hong Kong Fried Rice",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Brown Garlic Fried Rice",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Veg Mix Fried Rice",
+     "d": "",
+     "p": 250,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Curd Rice",
+     "d": "",
+     "p": 80,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Curd Rice Special",
+     "d": "",
+     "p": 100,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Dal Khichadi",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "dal"
+    },
+    {
+     "n": "Palak Khichadi",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Jeera Rice",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Ghee Rice",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Methi Pulao",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Mushroom Fried Rice",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Palak Rice",
+     "d": "",
+     "p": 180,
+     "v": 1,
+     "i": "biryani"
+    },
+    {
+     "n": "Paneer Fried Rice",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Paneer Pulao",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "paneer"
+    }
+   ]
+  },
+  {
+   "cat": "Non-Veg Rice",
+   "items": [
+    {
+     "n": "Egg Rice",
+     "d": "",
+     "p": 150,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Fried Rice",
+     "d": "",
+     "p": 150,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Schezwan Fried Rice",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Singapore Fried Rice",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Hong Kong Fried Rice",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Brown Garlic Fried Rice",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Chicken Fried Rice",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Schezwan Fried Rice",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Singapore Fried Rice",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Hong Kong Fried Rice",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Brown Garlic Fried Rice",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Prawns Fried Rice",
+     "d": "",
+     "p": 250,
+     "v": 0,
+     "i": "prawns"
+    },
+    {
+     "n": "Mix Non-Veg Fried Rice",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "biryani"
+    },
+    {
+     "n": "Chicken Triple Fried Rice",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "chicken-curry"
+    }
+   ]
+  },
+  {
+   "cat": "Noodles",
+   "items": [
+    {
+     "n": "Veg Noodles",
+     "d": "",
+     "p": 140,
+     "v": 1,
+     "i": "noodles"
+    },
+    {
+     "n": "Veg Hakka Noodles",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "noodles"
+    },
+    {
+     "n": "Veg Schezwan Noodles",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "noodles"
+    },
+    {
+     "n": "Veg Singapore Noodles",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "noodles"
+    },
+    {
+     "n": "Veg Hong Kong Noodles",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "noodles"
+    },
+    {
+     "n": "Veg Brown Garlic Noodles",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "noodles"
+    },
+    {
+     "n": "Paneer Noodles",
+     "d": "",
+     "p": 190,
+     "v": 1,
+     "i": "paneer"
+    },
+    {
+     "n": "Egg Hakka Noodles",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Schezwan Noodles",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Singapore Noodles",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Hong Kong Noodles",
+     "d": "",
+     "p": 170,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Egg Brown Garlic Noodles",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "egg-curry"
+    },
+    {
+     "n": "Chicken Hakka Noodles",
+     "d": "",
+     "p": 180,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Schezwan Noodles",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Singapore Noodles",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Hong Kong Noodles",
+     "d": "",
+     "p": 200,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Chicken Brown Garlic Noodles",
+     "d": "",
+     "p": 210,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Mix Noodles",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "noodles"
+    },
+    {
+     "n": "Mix Noodles With Prawns",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "prawns"
+    }
+   ]
+  },
+  {
+   "cat": "Pasta",
+   "items": [
+    {
+     "n": "White Creamy Pasta (Veg)",
+     "d": "",
+     "p": 160,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Red Creamy Pasta (Veg)",
+     "d": "",
+     "p": 170,
+     "v": 1,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "White Cream Chicken Pasta",
+     "d": "",
+     "p": 260,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Red Creamy Chicken Pasta",
+     "d": "",
+     "p": 270,
+     "v": 0,
+     "i": "chicken-curry"
+    },
+    {
+     "n": "Mix Pasta (Non-Veg)",
+     "d": "",
+     "p": 300,
+     "v": 0,
+     "i": "veg-sabzi"
+    },
+    {
+     "n": "Mix Pasta (Non-Veg) With Prawns",
+     "d": "",
+     "p": 350,
+     "v": 0,
+     "i": "prawns"
+    }
+   ]
+  },
+  {
+   "cat": "Momo",
+   "items": [
+    {
+     "n": "Veg Momo",
+     "d": "",
+     "p": 120,
+     "v": 1,
+     "i": "momo"
+    },
+    {
+     "n": "Paneer Momo",
+     "d": "",
+     "p": 150,
+     "v": 1,
+     "i": "momo"
+    },
+    {
+     "n": "Chicken Momo",
+     "d": "",
+     "p": 160,
+     "v": 0,
+     "i": "momo"
+    }
+   ]
+  }
+ ],
+ "offers": []
+}

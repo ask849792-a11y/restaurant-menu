@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWADISHTA – Owner Admin</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#faf6ec;color:#3d2c0a;padding:16px;padding-bottom:90px}
+h1{font-size:22px;margin:6px 0 2px}
+h2{font-size:18px;margin:24px 0 8px;border-bottom:2px solid #e3c98a;padding-bottom:4px}
+label{display:block;font-size:13px;margin:8px 0 2px;font-weight:600}
+input,select,textarea{width:100%;box-sizing:border-box;padding:10px;border:1px solid #cbb47a;border-radius:8px;font:inherit;background:#fff}
+button{padding:10px 14px;border:0;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;background:#8f6510;color:#fff}
+button.sec{background:#fff;color:#3d2c0a;border:1px solid #cbb47a}
+button.del{background:#a3271b;padding:6px 10px;font-size:13px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.row>*{flex:1}
+.row button{flex:0 0 auto}
+.item{display:flex;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #eadfca}
+.item .nm{flex:1}
+.item small{color:#7a6a45}
+.card{background:#fff;border:1px solid #e3c98a;border-radius:12px;padding:12px;margin:10px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #cbb47a;padding:12px 16px;display:flex;gap:8px;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+.bar button{flex:1}
+#status{font-size:14px;margin:8px 0;color:#5a4a1f}
+.note{font-size:13px;color:#7a6a45;line-height:1.4}
+a{color:#8f6510}
+</style>
+</head>
+<body>
+<h1>Owner Admin</h1>
+<p class="note">Manage menu items, offers and settings. Changes are saved as a draft on this device; tap <b>Publish live</b> to update the website for customers. <a href="/">View menu</a></p>
+
+<h2>Menu items</h2>
+<div class="card">
+  <div class="row">
+    <div><label for="cat">Category</label><select id="cat"></select></div>
+    <div><label for="newCat">or new category</label><input id="newCat" placeholder="e.g. Desserts"></div>
+  </div>
+  <div class="row">
+    <div><label for="nm">Dish name</label><input id="nm" placeholder="Paneer Tikka"></div>
+    <div><label for="pr">Price</label><input id="pr" type="number" min="0" placeholder="180"></div>
+  </div>
+  <label><input type="checkbox" id="vg" checked style="width:auto"> Vegetarian</label>
+  <button id="addItem" style="margin-top:10px">Add item</button>
+</div>
+<div id="menuList"></div>
+
+<h2>Offers</h2>
+<div id="offerList"></div>
+<div class="card">
+  <label for="ot">Offer title</label><input id="ot" placeholder="Weekend Special">
+  <label for="od">Details</label><input id="od" placeholder="10% off on all biryani">
+  <label for="oc">Coupon code (optional)</label><input id="oc" placeholder="WEEKEND10">
+  <button id="addOffer" style="margin-top:10px">Add offer</button>
+</div>
+
+<h2>Settings</h2>
+<div class="card">
+  <label for="wa">WhatsApp number (country code, no +)</label><input id="wa" placeholder="916363287266">
+  <label for="cur">Currency symbol</label><input id="cur" placeholder="₹">
+</div>
+
+<h2>Publish</h2>
+<div class="card">
+  <p class="note">To publish you need a GitHub token with read/write access to the <b>restaurant-menu</b> repository. It is stored only in this browser.</p>
+  <label for="tok">GitHub token</label><input id="tok" type="password" placeholder="github_pat_...">
+  <button id="publish" style="margin-top:10px">Publish live</button>
+  <p id="status"></p>
+</div>
+
+<div class="bar">
+  <button id="draft" class="sec">Save draft</button>
+  <button id="reset" class="sec">Reload live</button>
+</div>
+
+<script>
+var REPO_OWNER="ask849792-a11y", REPO_NAME="restaurant-menu", BRANCH="main";
+var DATA=null;
+function $(id){return document.getElementById(id)}
+function status(t){$("status").textContent=t}
+function liveUrl(){return "https://raw.githubusercontent.com/"+REPO_OWNER+"/"+REPO_NAME+"/"+BRANCH+"/data.json?t="+Date.now()}
+function loadLive(){
+  return fetch(liveUrl()).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){
+    return fetch("/data.json",{cache:"no-store"}).then(function(r){return r.json()});
+  });
+}
+function saveDraft(){localStorage.setItem("admin_draft",JSON.stringify(DATA));status("Draft saved on this device.");}
+function render(){
+  var sel=$("cat"), cur=sel.value;
+  sel.innerHTML=DATA.menu.map(function(c,i){return '<option value="'+i+'">'+esc(c.cat)+'</option>'}).join("");
+  if(cur!==""&&cur<DATA.menu.length)sel.value=cur;
+  $("menuList").innerHTML=DATA.menu.map(function(c,ci){
+    return '<div class="card"><b>'+esc(c.cat)+'</b> <small>('+c.items.length+')</small>'+(c.items.length?c.items.map(function(it,ii){
+      return '<div class="item"><span class="nm">'+esc(it.n)+' '+(it.v?'<small>Veg</small>':'')+'</span><span>'+esc(DATA.currency)+it.p+'</span><button class="del" data-del="'+ci+'-'+ii+'">Delete</button></div>';
+    }).join(""):'<p class="note">No items. Add one above.</p>')+'</div>';
+  }).join("");
+  $("offerList").innerHTML=DATA.offers.length?DATA.offers.map(function(o,i){
+    return '<div class="card"><b>'+esc(o.title)+'</b><br><span class="note">'+esc(o.desc||"")+'</span>'+(o.code?'<br><small>Code: '+esc(o.code)+'</small>':'')+'<br><button class="del" data-deloffer="'+i+'" style="margin-top:6px">Delete</button></div>';
+  }).join(""):'<p class="note">No offers yet.</p>';
+  $("wa").value=DATA.whatsapp||"";$("cur").value=DATA.currency||"";
+}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function snapshot(){DATA.whatsapp=$("wa").value.trim();DATA.currency=$("cur").value.trim()||"₹"}
+$("menuList").addEventListener("click",function(e){
+  var t=e.target.closest("[data-del]");if(!t)return;
+  var p=t.getAttribute("data-del").split("-");
+  if(!confirm("Delete this item?"))return;
+  DATA.menu[+p[0]].items.splice(+p[1],1);saveDraft();render();
+});
+$("offerList").addEventListener("click",function(e){
+  var t=e.target.closest("[data-deloffer]");if(!t)return;
+  if(!confirm("Delete this offer?"))return;
+  DATA.offers.splice(+t.getAttribute("data-deloffer"),1);saveDraft();render();
+});
+$("addItem").onclick=function(){
+  var name=$("nm").value.trim(), price=parseFloat($("pr").value), veg=$("vg").checked, nc=$("newCat").value.trim();
+  if(!name){alert("Enter a dish name.");return}
+  if(!isFinite(price)||price<0){alert("Enter a valid price.");return}
+  var ci;
+  if(nc){DATA.menu.push({cat:nc,items:[]});ci=DATA.menu.length-1}
+  else{ci=parseInt($("cat").value,10);if(isNaN(ci)){alert("Choose a category.");return}}
+  DATA.menu[ci].items.push({n:name,d:"",p:price,v:veg?1:0});
+  $("nm").value="";$("pr").value="";$("newCat").value="";
+  saveDraft();render();
+};
+$("addOffer").onclick=function(){
+  var t=$("ot").value.trim();if(!t){alert("Enter an offer title.");return}
+  DATA.offers.push({title:t,desc:$("od").value.trim(),code:$("oc").value.trim()});
+  $("ot").value="";$("od").value="";$("oc").value="";
+  saveDraft();render();
+};
+$("draft").onclick=function(){snapshot();saveDraft()};
+$("reset").onclick=function(){if(confirm("Discard draft and load live data?")){localStorage.removeItem("admin_draft");init()}};
+function b64(s){return btoa(unescape(encodeURIComponent(s)))}
+$("publish").onclick=function(){
+  snapshot();
+  var tok=$("tok").value.trim()||localStorage.getItem("gh_token")||"";
+  if(!tok){status("Please enter your GitHub token.");return}
+  localStorage.setItem("gh_token",tok);
+  var api="https://api.github.com/repos/"+REPO_OWNER+"/"+REPO_NAME+"/contents/data.json";
+  status("Publishing…");
+  fetch(api+"?ref="+BRANCH,{headers:{Authorization:"Bearer "+tok,"Accept":"application/vnd.github+json"}})
+  .then(function(r){return r.ok?r.json():Promise.reject("GitHub read failed ("+r.status+")")})
+  .then(function(j){
+    return fetch(api,{method:"PUT",headers:{Authorization:"Bearer "+tok,"Accept":"application/vnd.github+json","Content-Type":"application/json"},
+      body:JSON.stringify({message:"Update menu and offers",content:b64(JSON.stringify(DATA,null,1)),sha:j.sha,branch:BRANCH})});
+  })
+  .then(function(r){return r.ok?r.json():r.text().then(function(t){throw "GitHub save failed ("+r.status+"): "+t})})
+  .then(function(){localStorage.removeItem("admin_draft");status("Published. Customers see the update within a few minutes.")})
+  .catch(function(e){status(String(e))});
+};
+function init(){
+  var draft=localStorage.getItem("admin_draft");
+  if(draft){try{DATA=JSON.parse(draft);render();status("Draft loaded from this device (not yet published).");return}catch(e){}}
+  status("Loading live data…");
+  loadLive().then(function(d){DATA=d;DATA.offers=DATA.offers||[];render();status("")}).catch(function(){status("Could not load menu data.")});
+}
+init();
+</script>
+</body>
+</html>
