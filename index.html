@@ -108,7 +108,7 @@ a.send{display:block;text-align:center;text-decoration:none;background:linear-gr
       <label><input type="radio" name="ot" value="Takeaway" checked> Takeaway</label>
       <label><input type="radio" name="ot" value="Delivery"> Delivery</label>
     </div>
-    <div id="addrWrap" style="display:none"><label for="addr">Delivery address</label><textarea id="addr" rows="2"></textarea></div>
+    <div id="addrWrap" style="display:none"><label for="addr">Delivery address</label><textarea id="addr" rows="2"></textarea><button type="button" id="locBtn" style="margin-top:8px;width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font:inherit;cursor:pointer">Send my current location</button><p class="hint" id="locMsg" role="status"></p></div>
     <label for="note">Any note (optional)</label>
     <input id="note" placeholder="Less spicy, no onion...">
     <p class="err" id="err" role="alert"></p>
@@ -193,10 +193,21 @@ function build(){
   L.o.forEach(function(x){msg+=x.q+" x "+x.n+" = "+CURRENCY+x.s+"\n"});
   msg+="\n*Total: "+CURRENCY+L.tot+"*\n";
   msg+="(Packing charges are extra"+(ot==="Delivery"?" and delivery charges are extra too":"")+" — restaurant will inform the final bill.)\n\nName: "+name+"\nPhone: "+phone+"\nType: "+ot+"\n";
-  if(ot==="Delivery")msg+="Address: "+addr+"\n";
+  if(ot==="Delivery"){msg+="Address: "+addr+"\n";if(LOC)msg+="Location: https://maps.google.com/?q="+LOC+"\n"}
   if(note)msg+="Note: "+note+"\n";
   return {msg:msg};
 }
+  var LOC=null;
+  $("locBtn").onclick=function(){
+    $("locMsg").textContent="Getting your location…";
+    navigator.geolocation.getCurrentPosition(function(p){
+      LOC=p.coords.latitude.toFixed(6)+","+p.coords.longitude.toFixed(6);
+      $("locMsg").textContent="Location added. It will go with your order on WhatsApp.";
+    },function(){
+      $("locMsg").textContent="Could not get location. Please allow it or type the address above.";
+      LOC=null;
+    },{enableHighAccuracy:true,timeout:10000});
+  };
 $("sendBtn").addEventListener("click",function(e){
   var r=build();
   if(r.err){e.preventDefault();$("err").textContent=r.err;return}
