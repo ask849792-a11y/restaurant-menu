@@ -74,11 +74,10 @@ a{color:#8f6510}
 </div>
 
 <script>
-var REPO_OWNER="ask849792-a11y", REPO_NAME="restaurant-menu", BRANCH="main";
 var DATA=null;
 function $(id){return document.getElementById(id)}
 function status(t){$("status").textContent=t}
-function liveUrl(){return "https://raw.githubusercontent.com/"+REPO_OWNER+"/"+REPO_NAME+"/"+BRANCH+"/data.json?t="+Date.now()}
+function liveUrl(){return "/api/data?t="+Date.now()}
 function loadLive(){
   return fetch(liveUrl()).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){
     return fetch("/data.json",{cache:"no-store"}).then(function(r){return r.json()});

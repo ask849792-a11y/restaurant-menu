@@ -1,6 +1,4 @@
-var REPO_OWNER = "ask849792-a11y";
-var REPO_NAME = "restaurant-menu";
-var BRANCH = "main";
+var blob = require("@vercel/blob");
 
 function bad(res, code, msg) {
   res.status(code).json({ ok: false, error: msg });
@@ -26,8 +24,7 @@ function validData(d) {
 
 module.exports = async function handler(req, res) {
   if (req.method !== "POST") return bad(res, 405, "Use POST.");
-  var token = process.env.GITHUB_TOKEN;
-  if (!token) return bad(res, 500, "Publishing is not configured on the server.");
+  if (!process.env.BLOB_READ_WRITE_TOKEN) return bad(res, 500, "Publishing is not configured on the server.");
 
   var data = req.body;
   if (typeof data === "string") {
@@ -35,33 +32,13 @@ module.exports = async function handler(req, res) {
   }
   if (!validData(data)) return bad(res, 400, "Invalid menu data.");
 
-  var api = "https://api.github.com/repos/" + REPO_OWNER + "/" + REPO_NAME + "/contents/data.json";
-  var headers = {
-    Authorization: "Bearer " + token,
-    Accept: "application/vnd.github+json",
-    "User-Agent": "swadishta-admin"
-  };
-
   try {
-    var cur = await fetch(api + "?ref=" + BRANCH, { headers: headers });
-    if (!cur.ok) return bad(res, 502, "Could not read the live menu file from GitHub (" + cur.status + ").");
-    var curJson = await cur.json();
-
-    var body = JSON.stringify({
-      message: "Update menu and offers",
-      content: Buffer.from(JSON.stringify(data, null, 1)).toString("base64"),
-      sha: curJson.sha,
-      branch: BRANCH
+    await blob.put("data.json", JSON.stringify(data, null, 1), {
+      access: "private",
+      addRandomSuffix: false,
+      allowOverwrite: true,
+      contentType: "application/json"
     });
-    var put = await fetch(api, {
-      method: "PUT",
-      headers: Object.assign({ "Content-Type": "application/json" }, headers),
-      body: body
-    });
-    if (!put.ok) {
-      var t = await put.text();
-      return bad(res, 502, "GitHub save failed (" + put.status + "): " + t.slice(0, 200));
-    }
     res.status(200).json({ ok: true });
   } catch (e) {
     bad(res, 500, "Publish failed: " + (e && e.message ? e.message : String(e)));
