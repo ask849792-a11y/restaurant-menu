@@ -63,9 +63,7 @@ a{color:#8f6510}
 
 <h2>Publish</h2>
 <div class="card">
-  <p class="note">To publish you need a GitHub token with read/write access to the <b>restaurant-menu</b> repository. It is stored only in this browser.</p>
-  <p class="note">How to get one: GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token → tick <b>repo</b> → copy and paste it here.</p>
-  <label for="tok">GitHub token</label><input id="tok" type="password" placeholder="github_pat_...">
+  <p class="note">Tap <b>Publish live</b> to save your changes to the website for customers.</p>
   <button id="publish" style="margin-top:10px">Publish live</button>
   <p id="status"></p>
 </div>
@@ -133,26 +131,12 @@ $("addOffer").onclick=function(){
 };
 $("draft").onclick=function(){snapshot();saveDraft()};
 $("reset").onclick=function(){if(confirm("Discard draft and load live data?")){localStorage.removeItem("admin_draft");init()}};
-function b64(s){return btoa(unescape(encodeURIComponent(s)))}
 $("publish").onclick=function(){
   snapshot();
-  var tok=$("tok").value.trim()||localStorage.getItem("gh_token")||"";
-  if(!tok){status("Please enter your GitHub token.");return}
-  localStorage.setItem("gh_token",tok);
-  var api="https://api.github.com/repos/"+REPO_OWNER+"/"+REPO_NAME+"/contents/data.json";
   status("Publishing…");
-  fetch(api+"?ref="+BRANCH,{headers:{Authorization:"Bearer "+tok,"Accept":"application/vnd.github+json"}})
-  .then(function(r){return r.ok?r.json():Promise.reject("GitHub read failed ("+r.status+")")})
-  .then(function(j){
-    return fetch(api,{method:"PUT",headers:{Authorization:"Bearer "+tok,"Accept":"application/vnd.github+json","Content-Type":"application/json"},
-      body:JSON.stringify({message:"Update menu and offers",content:b64(JSON.stringify(DATA,null,1)),sha:j.sha,branch:BRANCH})});
-  })
-  .then(function(r){
-    if(r.ok)return r.json();
-    if(r.status===401)throw "Token is invalid or expired. Paste a new GitHub token.";
-    if(r.status===403||r.status===404)throw "Token has no write permission. Create a classic token with the 'repo' box ticked for the restaurant-menu repository.";
-    return r.text().then(function(t){throw "GitHub save failed ("+r.status+"): "+t});
-  })
+  fetch("/api/publish",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(DATA)})
+  .then(function(r){return r.json().catch(function(){return Promise.reject("Publish failed ("+r.status+")")})})
+  .then(function(j){if(!j.ok)throw j.error||"Publish failed."})
   .then(function(){localStorage.removeItem("admin_draft");status("Published. Customers see the update within a few minutes.")})
   .catch(function(e){status(String(e))});
 };
